@@ -12,12 +12,20 @@
 - 검색에는 Elasticsearch
 - 유저 관리는 Postgresql RDB
 - 캐시가 필요하면 Redis
-
+- 기타
+  - Swagger
 
 ## Considerations
 - 책 정보 저장할 때 ES, RDB 모두 저장?
 
+## Non-Goals
+- 부하 테스트
 
 ## Short term goals
+- 유저 별 책 데이터베이스 만들기
+- 유저의 책 데이터베이스 대상으로 검색 API
+- 기본적으로 사용되는 Spring 기술 사용해보기
 
-
+## TODO
+- Database RDB/ES Configuration
+- Book 도메인 설계, 서비스 구현
